@@ -1,0 +1,25 @@
+# --- Identity ---
+id: "4174c971-3ddf-4406-8ff7-1c5884467d1f"
+name: "customer-tone-guide"
+display_name: "Customer Tone Guide"
+description: "Reference to the company's customer communication tone and style guidelines"
+version: "1.0.0"
+engine: ">=0.1.0"
+author:
+  name: "skrptiq"
+  url: "https://hub.skrptiq.ai"
+licence: "MIT"
+repository: "https://github.com/skrpts/hub-shared-customer-tone-guide"
+category: "shared"
+tags:
+  - "shared"
+  - "source"
+contents:
+  skills: 0
+  prompts: 0
+  workflows: 0
+  services: 0
+  sources: 1
+  documents: 0
+  assets: 0
+  total: 1
