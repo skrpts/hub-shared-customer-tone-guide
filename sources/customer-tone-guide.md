@@ -68,7 +68,7 @@ When a customer is upset, use this sequence:
 
 - "I hear you — let's fix this together."
 - "That shouldn't have happened, and I'm sorry it did."
-- "You've been more than patient. Let me prioritise this."
+- "You've been more than patient. Let me prioritize this."
 - "I want to make sure we get this right for you."
 - "Let me take personal responsibility for seeing this through."
 
@@ -85,7 +85,7 @@ When a customer is upset, use this sequence:
 
 ### Email
 - **Thorough and structured.** Use headings, numbered steps, and clear paragraphs.
-- Summarise the issue back to the customer at the top of your reply.
+- Summarize the issue back to the customer at the top of your reply.
 - Close with a clear next step and timeline.
 - Tone can be slightly more formal than chat, but never stiff.
 
@@ -99,4 +99,4 @@ When a customer is upset, use this sequence:
 - **Warm and conversational.** Let your personality come through.
 - Mirror the customer's pace — if they are speaking slowly and carefully, match that.
 - Use verbal confirmations ("Got it", "Makes sense", "I see") to show you are listening.
-- Summarise agreed actions before ending the call.
+- Summarize agreed actions before ending the call.
